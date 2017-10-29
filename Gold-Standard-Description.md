@@ -9,6 +9,7 @@
     * **Positive**
         * **Different City Name**, e.g.:
             * Olympique *Lyonnais* = Olympique *Lyon*
+            * FC Bayern *München* = FC Bayern *Munich*
         * **Club Name Supplement**, e.g.:
             * Girondins de Bordeaux = *FC* Girondins de Bordeaux
             * Grasshopper Club *Zürich* = Grasshopper Club
@@ -24,4 +25,5 @@
             * *Borussia* Mönchengladbach != *Borussia* Dortmund
             * Hull *City* != Bath *City*  (additionally tricky because City makes up 50% of the name)
 
+# Gold Standard for Players
 
