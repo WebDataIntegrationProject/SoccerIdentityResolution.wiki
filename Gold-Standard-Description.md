@@ -7,21 +7,21 @@
  
 * **Corner Cases**:
     * **Positive**
-        * Different City Name
+        * **Different City Name**, e.g.:
             * Olympique *Lyonnais* = Olympique *Lyon*
-        * Club Name Supplement, e.g.:
+        * **Club Name Supplement**, e.g.:
             * Girondins de Bordeaux = *FC* Girondins de Bordeaux
             * Grasshopper Club *Zürich* = Grasshopper Club
             * *CD* Tondela = Tondela
     * **Negative**
-        * "Second" club versions, e.g.:
-            * FC Bayern München II != FC Bayern München
-            * 1. FC Köln II != 1. FC Köln
-        * Youth club version, e.g.:
-            * Sparta Rotterdam U19 != Sparta Rotterdam
-            * Sevilla FC Jugend != Sevilla FC
-        * Same Name subparts, e.g.:
-            * Borussia Mönchengladbach != Borussia Dortmund
-            * Hull City != Bath City  (additionally tricky because City makes up 50% of the name)
+        * **"Second" club versions**, e.g.:
+            * FC Bayern München *II* != FC Bayern München
+            * 1. FC Köln *II* != 1. FC Köln
+        * **Youth club versions**, e.g.:
+            * Sparta Rotterdam *U19* != Sparta Rotterdam
+            * Sevilla FC *Jugend* != Sevilla FC
+        * **Same name subparts**, e.g.:
+            * *Borussia* Mönchengladbach != *Borussia* Dortmund
+            * Hull *City* != Bath *City*  (additionally tricky because City makes up 50% of the name)
 
 
