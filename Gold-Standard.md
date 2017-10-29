@@ -1,7 +1,5 @@
 ## Gold Standard for Clubs
 
-### Kaggle vs. Transfermarkt data
-
 * **No. of positive examples**: 9
 * **No. of negative examples**: 13
  
@@ -38,8 +36,6 @@ negative corner cases: 5
 
 
 ## Gold Standard for Players
-
-### Kaggle vs. Transfermarkt data
 
 * **No. of positive examples**: 10
 * **No. of negative examples**: 15
