@@ -1,4 +1,4 @@
-## Make sure you make notes on these topics
+## Make sure you make notes on:
 ### 1. Content and size of your gold standard?
 * Which classes/data sets are included?
 * What „corner cases“ did you include?
