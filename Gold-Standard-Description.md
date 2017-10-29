@@ -1,6 +1,6 @@
-# Gold Standard for Clubs
+## Gold Standard for Clubs
 
-## Kaggle vs. Transfermarkt data
+### Kaggle vs. Transfermarkt data
 
 * **No. of positive examples**: 9
 * **No. of negative examples**: 13
@@ -25,7 +25,9 @@
             * *Borussia* Mönchengladbach != *Borussia* Dortmund
             * Hull *City* != Bath *City*  (additionally tricky because City makes up 50% of the name)
 
-# Gold Standard for Players
+## Gold Standard for Players
+
+### Kaggle vs. Transfermarkt data
 
 * **No. of positive examples**: 10
 * **No. of negative examples**: 15
