@@ -2,8 +2,8 @@
 
 ## Kaggle vs. Transfermarkt data
 
-* **No. of positive examples**: 7
-* **No. of negative examples**: 14
+* **No. of positive examples**: 9
+* **No. of negative examples**: 13
  
 * **Corner Cases**:
     * **Positive**
@@ -27,8 +27,8 @@
 
 # Gold Standard for Players
 
-* **No. of positive examples**: 7
-* **No. of negative examples**: 14
+* **No. of positive examples**: 10
+* **No. of negative examples**: 15
  
 * **Corner Cases**:
     * **Positive**
