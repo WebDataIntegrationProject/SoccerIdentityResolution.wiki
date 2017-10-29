@@ -27,9 +27,13 @@
 
 
 DBpedia/Kaggle
+
 Total mappings: 30
+
 Corner Cases total: 20
+
 Positive Corner cases: 15
+
 negative corner cases: 5
 
 
