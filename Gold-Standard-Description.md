@@ -17,7 +17,7 @@
     * **Negative**
         * **"Second" club versions**, e.g.:
             * FC Bayern München *II* != FC Bayern München
-            * 1. FC Köln *II* != 1. FC Köln
+            * '1. FC Köln *II* != 1. FC Köln
         * **Youth club versions**, e.g.:
             * Sparta Rotterdam *U19* != Sparta Rotterdam
             * Sevilla FC *Jugend* != Sevilla FC
