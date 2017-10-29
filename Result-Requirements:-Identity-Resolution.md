@@ -7,6 +7,7 @@
 
     --> see [Gold Standard](https://github.com/WebDataIntegrationProject/SoccerIdentityResolution/wiki/Gold-Standard-Description)
 
+
 ### 2. Which matching rules did you try?
 * **What happens with P/R/F1?**
 * **Which attribute comparators / similarity measures did you use?**
