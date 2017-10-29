@@ -35,11 +35,11 @@
         * **Umlauts/Apostrophes**, e.g.:
             * Thomas M*ue*ller = Thomas M*ü*ller
             * Mario G*ó*mez = Mario G*o*mez
-        * Different club membership, e.g.:
+        * **Different club membership**, e.g.:
             * Hulk (club: *Porto*) = Hulk (club: *Zenit St. Petersburg*)
     * **Negative**
-        * Same birth date
-        * Similar / same names, e.g.:
+        * **Same birth date**
+        * **Similar / same names**, e.g.:
             * Christiano Ronaldo != Ronaldo
             * Daniel Lopez != Daniel Lopes
             * Thomas Mueller (FC Bayern München) != Thomas Müller (FSC Lohfelden)
