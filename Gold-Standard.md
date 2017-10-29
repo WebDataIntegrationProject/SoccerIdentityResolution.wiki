@@ -25,6 +25,14 @@
             * *Borussia* Mönchengladbach != *Borussia* Dortmund
             * Hull *City* != Bath *City*  (additionally tricky because City makes up 50% of the name)
 
+
+DBpedia/Kaggle
+Total mappings: 30
+Corner Cases total: 20
+Positive Corner cases: 15
+negative corner cases: 5
+
+
 ## Gold Standard for Players
 
 ### Kaggle vs. Transfermarkt data
