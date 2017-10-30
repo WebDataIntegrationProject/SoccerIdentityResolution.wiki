@@ -33,7 +33,11 @@ This means you have to decide **manually** on the following:
 **Note**: Subset #1 should not contain any samples of Subset #2!
 
 ### Short Summary
-For machine learning you have to decide which learning algorithm or ensemble learner you want to use (e.g. logistic regression and/or decision tree). This algorithm gets trained with some labeled training set (subset of the gold standard). You could also export the training and test set as csv and import it into RapidMiner or Python to learn a model.
+Equally to the Linear Comparison, you have to decide on the features (= comparators) in the beginning. See bullet point "Comparators" of the linear comparison section above. Hence, your input for the learning algorithm are comparison values based on different comparators. 
+
+Instead of combining these just linearly, with machine learning you can combine them with more sophisticated models. This means you have to decide which learning algorithm or ensemble learner you want to use (e.g. logistic regression and/or decision tree). 
+
+This algorithm gets trained with some labeled training set (subset of the gold standard). You could also export the training and test set as csv and import it into RapidMiner or Python to learn a model.
 
 
 From here on we should track all the matching rules related things we try with the corresponding resulting performance:
