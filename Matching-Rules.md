@@ -1,12 +1,14 @@
-## Overall
-For each approach we are using the data as follows:
+## Approaches
+### Linear Combination
+**1 - Data**
+
 * **Training Set**: XML files (e.g. kaggle.xml, transfermarkt.xml)
 * **Test Set**: Gold Standard
 
 **Note**: As the XMLs can contain a lot of data, we have to use blocking methods to improve the run time performance. With thousands of example at once in the training set and multiple comparators / models used, the program will run for a very long time. Therefore, a good blocking strategy is important! (see: [Blocking](https://github.com/WebDataIntegrationProject/SoccerIdentityResolution/wiki/Blocking))
 
-## Approaches
-### Linear Combination
+**2 - Short Summary**
+
 The linear combination is a very simple approach. It computes a comparison score for each comparison based on the following formula:
 
 **score = w1 * comp_A + w2 * comp_B + w3 * comp_C**
@@ -24,6 +26,10 @@ This means you have to decide **manually** on the following:
      * How important is each feature for the overall comparison (e.g. 0.6 for Levenshtein of fullName and 0.4 for cosine on nationality)? 
 
 ## Machine Learning
+**1 - Data**
 
+* **Training Set**: Subset #1 of the Gold Standard
+* **Test Set**: Subset #2 of the Gold Standard
+(*Note*: Subset #1 should not contain any samples of Subset #2!)
 
 From here on we should track all the matching rules related things we try with the corresponding resulting performance:
