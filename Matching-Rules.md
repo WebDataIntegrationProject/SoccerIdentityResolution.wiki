@@ -1,6 +1,9 @@
 ## Overall
-**Training Set**: XML files (e.g. kaggle.xml, transfermarkt.xml)
-**Test Set**: Gold Standard
+For each approach we are using the data as follows:
+* **Training Set**: XML files (e.g. kaggle.xml, transfermarkt.xml)
+* **Test Set**: Gold Standard
+
+As the XMLs can contain a lot of data, we have to use blocking methods to improve the run time performance. With thousands of example at once in the training set and multiple comparators / models, the program will run for a very long time. Therefore, a good blocking strategy is important! (see: [Blocking](https://github.com/WebDataIntegrationProject/SoccerIdentityResolution/wiki/Blocking))
 
 ## Approaches
 ### Linear Combination
