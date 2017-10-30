@@ -1,3 +1,7 @@
+## Overall
+**Training Set**: XML files (e.g. kaggle.xml, transfermarkt.xml)
+**Test Set**: Gold Standard
+
 ## Approaches
 ### Linear Combination
 The linear combination is a very simple approach. It computes a comparison score for each comparison based on the following formula:
