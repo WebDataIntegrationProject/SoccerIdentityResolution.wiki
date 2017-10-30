@@ -30,7 +30,7 @@ This means you have to decide **manually** on the following:
 * **Training Set**: Subset #1 of the Gold Standard
 * **Test Set**: Subset #2 of the Gold Standard
 
-(*Note*: Subset #1 should not contain any samples of Subset #2!)
+**Note**: Subset #1 should not contain any samples of Subset #2!
 
 ### Short Summary
 For machine learning you have to decide which learning algorithm or ensemble learner you want to use (e.g. logistic regression and/or decision tree). This algorithm gets trained with some labeled training set (subset of the gold standard). You could also export the training and test set as csv and import it into RapidMiner or Python to learn a model.
