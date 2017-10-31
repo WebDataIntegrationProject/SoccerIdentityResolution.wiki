@@ -23,17 +23,18 @@
             * *Borussia* Mönchengladbach != *Borussia* Dortmund
             * Hull *City* != Bath *City*  (additionally tricky because City makes up 50% of the name)
 
+<br/>
+In the following we note some statistics of our gold standards for clubs:
 
-DBpedia/Kaggle
+**DBpedia/Kaggle**
+* Total Mappings: 32
+* Corner Cases Total: 14
+* Positive Corner Cases: 8
+* Negative Corner Cases: 6
 
-Total mappings: 30
-
-Corner Cases total: 20
-
-Positive Corner cases: 15
-
-negative corner cases: 5
-
+<!-- Add your club statistics here! -->
+<br/>
+<br/>
 
 ## Gold Standard for Players
 
@@ -54,6 +55,16 @@ negative corner cases: 5
             * Daniel Lopez != Daniel Lopes
             * Thomas Mueller (FC Bayern München) != Thomas Müller (FSC Lohfelden)
 
+<br/>
+In the following we note some statistics of our gold standards for players:
+
+**DBpedia/Kaggle**
+* Total Mappings: 
+* Corner Cases Total: 
+* Positive Corner Cases: 
+* Negative Corner Cases: 
+
+<!-- Add your club statistics here! -->
 
 
 
