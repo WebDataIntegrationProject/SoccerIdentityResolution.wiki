@@ -24,7 +24,7 @@
             * Hull *City* != Bath *City*  (additionally tricky because City makes up 50% of the name)
 
 <br/>
-In the following we note some statistics of our gold standards for clubs:
+In the following we note some statistics of our gold standards for clubs:<br/>
 
 **DBpedia/Kaggle**
 * Total Mappings: 33
@@ -60,7 +60,7 @@ In the following we note some statistics of our gold standards for clubs:
             * Thomas Mueller (FC Bayern München) != Thomas Müller (FSC Lohfelden)
 
 <br/>
-In the following we note some statistics of our gold standards for players:
+In the following we note some statistics of our gold standards for players:<br/>
 
 **DBpedia/Kaggle**
 * Total Mappings: 35
