@@ -50,6 +50,8 @@ In the following we note some statistics of our gold standards for clubs:
             * Hulk (club: *Porto*) = Hulk (club: *Zenit St. Petersburg*)
         * **Missing Names**, e.g.:
             * Ivanildo Cassamá = Ivanildo
+        * **"Dirty" Names**, e.g.:
+            * Raffael (footballer) = Raffael Caetano de Araújo
     * **Negative**
         * **Same birth date**
         * **Similar / same names**, e.g.:
