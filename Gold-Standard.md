@@ -48,6 +48,8 @@ In the following we note some statistics of our gold standards for clubs:
             * Mario G*ó*mez = Mario G*o*mez
         * **Different club membership**, e.g.:
             * Hulk (club: *Porto*) = Hulk (club: *Zenit St. Petersburg*)
+        * **Missing Names**, e.g.:
+            * Ivanildo Cassamá = Ivanildo
     * **Negative**
         * **Same birth date**
         * **Similar / same names**, e.g.:
