@@ -80,10 +80,10 @@ In the following we note some statistics of our gold standards for players:<br/>
 * Positive Corner Cases: 5
 * Negative Corner Cases: 7
 
-**TransferMarkt/Jokecamp**
+<!-- **TransferMarkt/Jokecamp**
 * Mappings Total: 27
 * Positive: 8
-* Negative: 19
+* Negative: 19 -->
 
 <!-- Add your club statistics here! -->
 
