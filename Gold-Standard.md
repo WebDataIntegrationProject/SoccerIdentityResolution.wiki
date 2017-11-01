@@ -50,9 +50,6 @@ In the following we note some statistics of our gold standards for clubs:<br/><b
 <br/>
 
 ## Gold Standard for Players
-
-* **No. of positive examples**: 10
-* **No. of negative examples**: 15
  
 * **Corner Cases**:
     * **Positive**
