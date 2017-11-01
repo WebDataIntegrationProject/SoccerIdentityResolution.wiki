@@ -1,8 +1,3 @@
-## Gold Standard for Clubs
-
-* **No. of positive examples**: 9
-* **No. of negative examples**: 13
- 
 * **Corner Cases**:
     * **Positive**
         * **Different City Name**, e.g.:
@@ -33,6 +28,14 @@ In the following we note some statistics of our gold standards for clubs:<br/><b
 * Corner Cases Total: 15
 * Positive Corner Cases: 9
 * Negative Corner Cases: 6
+
+**Kaggle/Transfermarkt**
+* Mappings Total: 22
+* Positive: 9
+* Negative: 12
+* Corner Cases Total: 17
+* Positive Corner Cases: 7
+* Negative Corner Cases: 10
 
 <!-- Add your club statistics here! -->
 **TransferMarkt/Jokecamp**
