@@ -5,7 +5,7 @@
     * **data sets**: DBPedia, Euro2016, Transfermarkt, Kaggle, Jokecamp
 * **What „corner cases“ did you include?**
 
-    → see [Gold Standard](https://github.com/WebDataIntegrationProject/SoccerIdentityResolution/wiki/Gold-Standard-Description)
+    → see [Gold Standard](https://github.com/WebDataIntegrationProject/SoccerIdentityResolution/wiki/Gold-Standard)
 
 
 ### 2. Which matching rules did you try?
