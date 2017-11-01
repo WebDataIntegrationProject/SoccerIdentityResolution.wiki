@@ -35,8 +35,8 @@ In the following we note some statistics of our gold standards for clubs:<br/><b
 * Negative Corner Cases: 6
 
 <!-- Add your club statistics here! -->
-**TransferMarkt/Jokecamp
-*Mappings Total: 9
+**TransferMarkt/Jokecamp**
+* Mappings Total: 9
 * Positive: 4
 * Negative: 5
 
