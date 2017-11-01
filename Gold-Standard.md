@@ -88,5 +88,13 @@ In the following we note some statistics of our gold standards for players:<br/>
 * Positive: 8
 * Negative: 19 -->
 
+**Kaggle/Transfermarkt**
+* Mappings Total: 25
+* Positive: 10
+* Negative: 15
+* Corner Cases Total: 19
+* Positive Corner Cases: 5 (if we also count as corner case that the player is in a different club then it's 10)
+* Negative Corner Cases: 14 
+
 <!-- Add your club statistics here! -->
 
