@@ -21,6 +21,8 @@
 <br/>
 In the following we note some statistics of our gold standards for clubs:<br/><br/>
 
+**Initial gold standard size (20):**
+
 **DBpedia/Kaggle**
 * Mappings Total: 33
 * Positive: 27
@@ -50,7 +52,7 @@ In the following we note some statistics of our gold standards for clubs:<br/><b
 <br/>
 
 ## Gold Standard for Players
- 
+
 * **Corner Cases**:
     * **Positive**
         * **Umlauts/Apostrophes**, e.g.:
@@ -71,6 +73,8 @@ In the following we note some statistics of our gold standards for clubs:<br/><b
 
 <br/>
 In the following we note some statistics of our gold standards for players:<br/><br/>
+
+**Initial gold standard size (20):**
 
 **DBpedia/Kaggle**
 * Mappings Total: 35
