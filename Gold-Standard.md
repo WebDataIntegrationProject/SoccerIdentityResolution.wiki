@@ -102,10 +102,8 @@ In the following we note some statistics of our gold standards for players:<br/>
 * Mappings Total: 25
 * Positive: 10
 * Negative: 15
-* Corner Cases Total: 19
+* Corner Cases Total: 19 (or 24)
 * Positive Corner Cases: 5 (if we also count as corner case that the player is in a different club then it's 10)
-5 + 
-(10 + 11111)
 * Negative Corner Cases: 14 
 
 ### **Extended gold standard size (>50):
@@ -113,6 +111,6 @@ In the following we note some statistics of our gold standards for players:<br/>
 * Mappings Total: 57
 * Positive: 23
 * Negative: 34
-* Corner Cases Total: 
-* Positive Corner Cases: 
-* Negative Corner Cases: 
+* Corner Cases Total: 37 (or 47)
+* Positive Corner Cases: 8 (if we also count as corner case that the player is in a different club then it's 18)
+* Negative Corner Cases: 29
