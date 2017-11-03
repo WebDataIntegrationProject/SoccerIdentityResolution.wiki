@@ -21,7 +21,7 @@
 <br/>
 In the following we note some statistics of our gold standards for clubs:<br/><br/>
 
- -- **Initial gold standard size (20):** --
+### Initial gold standard size (20):
 
 **DBpedia/Kaggle**
 * Mappings Total: 33
@@ -48,7 +48,7 @@ In the following we note some statistics of our gold standards for clubs:<br/><b
 * Positive Corner Cases: 9
 * Negative Corner Cases: 29
 
- -- **Extended gold standard size (>50):** --
+### Extended gold standard size (>50):
 
 <br/>
 <br/>
@@ -76,7 +76,7 @@ In the following we note some statistics of our gold standards for clubs:<br/><b
 <br/>
 In the following we note some statistics of our gold standards for players:<br/><br/>
 
- -- **Initial gold standard size (20):** --
+### Initial gold standard size (20):
 
 **DBpedia/Kaggle**
 * Mappings Total: 35
@@ -99,5 +99,5 @@ In the following we note some statistics of our gold standards for players:<br/>
 * Positive Corner Cases: 5 (if we also count as corner case that the player is in a different club then it's 10)
 * Negative Corner Cases: 14 
 
- -- **Extended gold standard size (>50):** --
+### **Extended gold standard size (>50):
 
