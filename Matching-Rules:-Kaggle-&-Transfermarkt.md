@@ -1,9 +1,21 @@
 ## Linear Combination
-### 1. Approach: Name & Birthdate
+
+### Approach: Birthdate
+* **Comparator**: PlayerHeightComparator (weight: 1.0)
+* **Blocker**: StandardRecordBlocker
+* **Threshold**: 0.9
+
+**Performance**: 
+* **Precision**: 0.9375
+* **Recall**: 0.6522
+* **F1**: 0.7692
+
+### Approach: Name & Birthdate
 * **Comparators**:
     * PlayerNameComparatorLevenshtein (weight: 0.4)
     * PlayerBirthDateComparatorLevenshtein (weight: 0.6)
 * **Blocker**: StandardRecordBlocker
+* **Threshold**: 0.9
 
 **Performance**: 
 
@@ -12,13 +24,16 @@
     * **Recall**: 0.6522
     * **F1**: 0.7692
 
-### 2. Approach: Name & Birthdate & Height
+### Approach: Name & Birthdate & Height
 * **Comparators**:
     * PlayerNameComparatorLevenshtein (weight: 0.3)
     * PlayerBirthDateComparatorLevenshtein (weight: 0.5)
     * PlayerHeightComparator (weight: 0.2)
 * **Blocker**: StandardRecordBlocker
-* **Performance**: 
+* **Threshold**: 0.9
+
+**Performance**: 
+
 1. **weights: 0.3 | 0.5 | 0.2**:
     * **Precision**: 0.9167
     * **Recall**: 0.4783
