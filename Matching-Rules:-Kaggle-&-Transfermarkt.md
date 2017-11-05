@@ -3,12 +3,24 @@
 ### Approach: Name
 * **Comparator**: PlayerNameComparatorLevenshtein (weight: 1.0)
 * **Blocker**: StandardRecordBlocker
-* **Threshold**: 0.9 
+ 
 
 **Performance**: 
-* **Precision**: 0.8750
-* **Recall**: 0.6087
-* **F1**: 0.7179
+
+* **Threshold**:
+    * **Precision**: 0.7895
+    * **Recall**: 0.6522
+    * **F1**: 0.7143
+
+* **Threshold**:
+    * **Precision**:
+    * **Recall**:
+    * **F1**:
+
+* **Threshold**: 0.9
+    * **Precision**: 0.8750
+    * **Recall**: 0.6087
+    * **F1**: 0.7179
 
 ### Approach: Birthdate
 * **Comparator**: PlayerHeightComparator (weight: 1.0)
