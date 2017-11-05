@@ -1,5 +1,5 @@
 ## Linear Combination
-### 1. Approach
+### 1. Approach: Name & Birthdate
 * **Comparators**:
     * PlayerNameComparatorLevenshtein (weight: 0.4)
     * PlayerBirthDateComparatorLevenshtein (weight: 0.6)
@@ -12,7 +12,7 @@
     * **Recall**: 0.6522
     * **F1**: 0.7692
 
-### 2. Approach
+### 2. Approach: Name & Birthdate & Height
 * **Comparators**:
     * PlayerNameComparatorLevenshtein (weight: 0.3)
     * PlayerBirthDateComparatorLevenshtein (weight: 0.5)
