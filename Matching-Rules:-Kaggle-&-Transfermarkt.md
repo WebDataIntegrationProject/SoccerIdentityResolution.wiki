@@ -5,9 +5,10 @@
     * PlayerBirthDateComparatorLevenshtein (weight: 0.6)
 * **Blocker**: StandardRecordBlocker
 * **Performance**: 
-    * **Precision**: 0.9375
-    * **Recall**: 0.6522
-    * **F1**: 0.7692
+    1. weights: 0.4 | 0.6:
+        * **Precision**: 0.9375
+        * **Recall**: 0.6522
+        * **F1**: 0.7692
 
 ### 2. Approach
 * **Comparators**:
@@ -16,8 +17,9 @@
     * PlayerHeightComparator (weight: 0.2)
 * **Blocker**: StandardRecordBlocker
 * **Performance**: 
-    * **Precision**: 0.9167
-    * **Recall**: 0.4783
-    * **F1**: 0.6286
+    1. weights: 0.3 | 0.5 | 0.2:
+        * **Precision**: 0.9167
+        * **Recall**: 0.4783
+        * **F1**: 0.6286
 
 ## Machine Learning
