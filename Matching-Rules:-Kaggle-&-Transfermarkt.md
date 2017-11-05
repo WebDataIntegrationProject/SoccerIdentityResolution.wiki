@@ -23,7 +23,7 @@
     * **F1**: 0.7179
 
 ### Approach: Birthdate
-* **Comparator**: PlayerHeightComparator (weight: 1.0)
+* **Comparator**: PlayerHeightComparator or PlayerBirthDateComparatorDateComparison (weight: 1.0)
 * **Blocker**: StandardRecordBlocker
 
 
