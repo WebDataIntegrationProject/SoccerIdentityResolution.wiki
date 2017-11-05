@@ -80,13 +80,7 @@
 
 **Performance**: 
 
-* **Threshold**: 0.8
-    * **weights: (0.4 | 0.6) & (0.45 | 0.55)**:
-        * **Precision**: 0.9375
-        * **Recall**: 0.6522
-        * **F1**: 0.7692
-
-* **Threshold**: 0.9
+* **Threshold**: 0.8 & 0.9
     * **weights: (0.4 | 0.6) & (0.45 | 0.55)**:
         * **Precision**: 0.9375
         * **Recall**: 0.6522
