@@ -7,15 +7,15 @@
 
 **Performance**: 
 
-* **Threshold**:
+* **Threshold**: 0.7
     * **Precision**: 0.7895
     * **Recall**: 0.6522
     * **F1**: 0.7143
 
-* **Threshold**:
-    * **Precision**:
-    * **Recall**:
-    * **F1**:
+* **Threshold**: 0.8
+    * **Precision**: 0.8824
+    * **Recall**: 0.6522
+    * **F1**: 0.7500
 
 * **Threshold**: 0.9
     * **Precision**: 0.8750
