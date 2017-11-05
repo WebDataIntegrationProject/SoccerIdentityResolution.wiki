@@ -1,9 +1,19 @@
 ## Linear Combination
 
+### Approach: Name
+* **Comparator**: PlayerNameComparatorLevenshtein (weight: 1.0)
+* **Blocker**: StandardRecordBlocker
+* **Threshold**: 0.9 
+
+**Performance**: 
+* **Precision**: 0.8750
+* **Recall**: 0.6087
+* **F1**: 0.7179
+
 ### Approach: Birthdate
 * **Comparator**: PlayerHeightComparator (weight: 1.0)
 * **Blocker**: StandardRecordBlocker
-* **Threshold**: 0.9
+* **Threshold**: 1.0 (also the same performance for 0.9)
 
 **Performance**: 
 * **Precision**: 0.9375
