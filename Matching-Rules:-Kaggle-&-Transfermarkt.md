@@ -25,12 +25,20 @@
 ### Approach: Birthdate
 * **Comparator**: PlayerHeightComparator (weight: 1.0)
 * **Blocker**: StandardRecordBlocker
-* **Threshold**: 1.0 (also the same performance for 0.9)
+
 
 **Performance**: 
-* **Precision**: 0.9375
-* **Recall**: 0.6522
-* **F1**: 0.7692
+* **Threshold**: 0.8:
+    * **Precision**: 0.8824
+    * **Recall**: 0.6522
+    * **F1**: 0.7500
+
+* **Threshold**: 0.9 & 1.0:
+    * **Precision**: 0.9375
+    * **Recall**: 0.6522
+    * **F1**: 0.7692
+
+
 
 ### Approach: Name & Birthdate
 * **Comparators**:
