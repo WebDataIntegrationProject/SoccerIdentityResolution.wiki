@@ -101,18 +101,11 @@
 
 **Performance**: 
 
-* **Threshold**: 0.8
+* **Threshold**: 0.8 & 0.9
     * **weights: (0.4 | 0.6) & (0.45 | 0.55)**:
-        * **Precision**:
-        * **Recall**:
-        * **F1**:
-
-* **Threshold**: 0.9
-    * **weights: (0.4 | 0.6) & (0.45 | 0.55)**:
-        * **Precision**:
-        * **Recall**:
-        * **F1**:
-
+        * **Precision**: 0.9333
+        * **Recall**: 0.6087
+        * **F1**: 0.7368
 
 ### Approach: Name & Birthdate & Height
 
@@ -125,13 +118,13 @@
 * **Blocker**: StandardRecordBlocker
 * **Threshold**: 0.9
 
-**Performance**: 
+**Performance**:
 
-1. **weights: 0.3 | 0.5 | 0.2**:
+* **weights: 0.3 | 0.5 | 0.2**:
     * **Precision**: 0.9167
     * **Recall**: 0.4783
     * **F1**: 0.6286
-2. **weights: 0.3 | 0.6 | 0.1**:
+* **weights: 0.3 | 0.6 | 0.1**:
     * **Precision**: 0.9333
     * **Recall**: 0.6087
     * **F1**: 0.7368
