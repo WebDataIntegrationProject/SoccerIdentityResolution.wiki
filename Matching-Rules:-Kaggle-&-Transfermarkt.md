@@ -4,7 +4,6 @@
 * **Comparator**: PlayerNameComparatorLevenshtein (weight: 1.0)
 * **Blocker**: StandardRecordBlocker
  
-
 **Performance**: 
 
 * **Threshold**: 0.7
@@ -26,7 +25,6 @@
 * **Comparator**: PlayerHeightComparator or PlayerBirthDateComparatorDateComparison (weight: 1.0)
 * **Blocker**: StandardRecordBlocker
 
-
 **Performance**: 
 * **Threshold**: 0.8:
     * **Precision**: 0.8824
@@ -38,21 +36,37 @@
     * **Recall**: 0.6522
     * **F1**: 0.7692
 
+### Approach: Height
+* **Comparator**: PlayerHeightComparator or PlayerBirthDateComparatorDateComparison (weight: 1.0)
+* **Blocker**: StandardRecordBlocker
 
+**Performance**: 
+* **Threshold**: 0.8 & 0.9 & 1.0:
+    * **Precision**: 0.7857
+    * **Recall**: 0.4783
+    * **F1**: 0.5946
 
 ### Approach: Name & Birthdate
 * **Comparators**:
     * PlayerNameComparatorLevenshtein (weight: 0.4)
     * PlayerBirthDateComparatorLevenshtein (weight: 0.6)
 * **Blocker**: StandardRecordBlocker
-* **Threshold**: 0.9
 
 **Performance**: 
 
-1. **weights: 0.4 | 0.6**:
-    * **Precision**: 0.9375
-    * **Recall**: 0.6522
-    * **F1**: 0.7692
+* **Threshold**: 0.8
+    * **weights: (0.4 | 0.6) & (0.45 | 0.55)**:
+        * **Precision**: 0.9375
+        * **Recall**: 0.6522
+        * **F1**: 0.7692
+
+* **Threshold**: 0.9
+    * **weights: (0.4 | 0.6) & (0.45 | 0.55)**:
+        * **Precision**: 0.9375
+        * **Recall**: 0.6522
+        * **F1**: 0.7692
+
+
 
 ### Approach: Name & Birthdate & Height
 * **Comparators**:
