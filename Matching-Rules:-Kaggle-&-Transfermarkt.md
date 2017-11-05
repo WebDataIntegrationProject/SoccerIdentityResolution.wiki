@@ -101,6 +101,27 @@
         * **Recall**: 0.6087
         * **F1**: 0.7368
 
+* **Threshold**: 0.5
+    * **weights: 0.5 | 0.5**:
+        * **Precision**: 0.7895
+        * **Recall**: 0.6522
+        * **F1**: 0.7143
+
+----------------------
+
+* **Comparators**:
+    * PlayerNameComparatorTokenizingJaccardSimilarity 
+    * PlayerBirthDateComparatorDateComparison 
+* **Blocker**: StandardRecordBlocker
+
+**Performance**: 
+
+* **Threshold**: 0.5
+    * **weights: 0.5 & 0.5**:
+        * **Precision**: 0.9375
+        * **Recall**: 0.6522
+        * **F1**: 0.7692
+
 ### Approach: Name & Birthdate & Height
 
 ----------------------
