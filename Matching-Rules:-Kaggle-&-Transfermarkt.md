@@ -1,9 +1,12 @@
 ## Linear Combination
 
 ### Approach: Name (Levenshtein)
+
+----------------------
+
 * **Comparator**: PlayerNameComparatorLevenshtein 
 * **Blocker**: StandardRecordBlocker
- 
+
 **Performance**: 
 
 * **Threshold**: 0.7
@@ -22,6 +25,9 @@
     * **F1**: 0.7179
 
 ### Approach: Name (Jaccard)
+
+----------------------
+
 * **Comparator**: PlayerNameComparatorTokenizingJaccardSimilarity 
 * **Blocker**: StandardRecordBlocker
  
@@ -33,6 +39,9 @@
     * **F1**: 0.7368
 
 ### Approach: Birthdate
+
+----------------------
+
 * **Comparator**: PlayerHeightComparator or PlayerBirthDateComparatorDateComparison 
 * **Blocker**: StandardRecordBlocker
 
@@ -48,6 +57,9 @@
     * **F1**: 0.7692
 
 ### Approach: Height
+
+----------------------
+
 * **Comparator**: PlayerHeightComparator or PlayerBirthDateComparatorDateComparison 
 * **Blocker**: StandardRecordBlocker
 
@@ -58,6 +70,9 @@
     * **F1**: 0.5946
 
 ### Approach: Name & Birthdate
+
+----------------------
+
 * **Comparators**:
     * PlayerNameComparatorLevenshtein 
     * PlayerBirthDateComparatorLevenshtein 
@@ -76,6 +91,8 @@
         * **Precision**: 0.9375
         * **Recall**: 0.6522
         * **F1**: 0.7692
+
+----------------------
 
 * **Comparators**:
     * PlayerNameComparatorTokenizingJaccardSimilarity 
@@ -97,9 +114,10 @@
         * **F1**:
 
 
-
-
 ### Approach: Name & Birthdate & Height
+
+----------------------
+
 * **Comparators**:
     * PlayerNameComparatorLevenshtein 
     * PlayerBirthDateComparatorLevenshtein
