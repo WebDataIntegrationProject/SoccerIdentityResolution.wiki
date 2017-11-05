@@ -19,9 +19,13 @@
     * PlayerHeightComparator (weight: 0.2)
 * **Blocker**: StandardRecordBlocker
 * **Performance**: 
-1. weights: 0.3 | 0.5 | 0.2:
+1. **weights: 0.3 | 0.5 | 0.2**:
     * **Precision**: 0.9167
     * **Recall**: 0.4783
     * **F1**: 0.6286
+2. **weights: 0.3 | 0.5 | 0.2**:
+    * **Precision**: 0.9333
+    * **Recall**: 0.6087
+    * **F1**: 0.7368
 
 ## Machine Learning
