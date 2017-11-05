@@ -9,4 +9,15 @@
     * **Recall**: 0.6522
     * **F1**: 0.7692
 
+### 2. Try
+* **Comparators**:
+    * PlayerNameComparatorLevenshtein (weight: 0.3)
+    * PlayerBirthDateComparatorLevenshtein (weight: 0.5)
+    * PlayerHeightComparator (weight: 0.2)
+* **Blocker**: StandardRecordBlocker
+* **Performance**: 
+    * **Precision**:
+    * **Recall**:
+    * **F1**:
+
 ## Machine Learning
