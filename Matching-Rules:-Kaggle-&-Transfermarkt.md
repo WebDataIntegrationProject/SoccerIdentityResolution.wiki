@@ -145,7 +145,7 @@
     * **F1**: 0.7368
 
 ### RESULT
-The performance of the matching rule is entirely determined by the birthdate comparison. Adding further features does not improve the performance (in fact rather decreases it!) at all. 
+The performance of the matching rule is entirely determined by the birthdate comparison (see section: "Birthdate" and "Name & Birthdate"). Adding further features does not improve the performance (in fact rather decreases it!) at all. 
 A more sophisticated approach (= machine learning) has to be tried as the linear combination cannot handle the dominance of the birthdate comparison, although the name comparison offers also a large potential for performance improvement.
 
 ## Machine Learning
