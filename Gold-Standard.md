@@ -3,10 +3,17 @@
         * **Different City Name**, e.g.:
             * Olympique *Lyonnais* = Olympique *Lyon*
             * FC Bayern *München* = FC Bayern *Munich*
+            * FC *Cologne* = 1. FC *Köln*
+            * Hamburg = Hamburger SV
         * **Club Name Supplement**, e.g.:
             * Girondins de Bordeaux = *FC* Girondins de Bordeaux
             * Grasshopper Club *Zürich* = Grasshopper Club
             * *CD* Tondela = Tondela
+        * **Abbreviations**, e.g.:
+            * Borussia *M.Gladbach* = Borussia *Mönchengladbach*
+            * *PSG* = *Paris Saint-Germain*
+        * **Special Characters/Accents**, e.g.:
+            * *Atletico* = *Atlético* Madrid
     * **Negative**
         * **"Second" club versions**, e.g.:
             * FC Bayern München *II* != FC Bayern München
@@ -17,7 +24,10 @@
         * **Same name subparts**, e.g.:
             * *Borussia* Mönchengladbach != *Borussia* Dortmund
             * Hull *City* != Bath *City*  (additionally tricky because City makes up 50% of the name)
-
+        * **Same city, different clubs**, e.g.:
+            * Real *Madrid* != Atlético *Madrid*
+        * **Name of one club included in name of another**, e.g.:
+            * *Arsenal* Tula != *Arsenal* (London!)
 <br/>
 In the following we note some statistics of our gold standards for clubs:<br/><br/>
 
@@ -68,6 +78,14 @@ In the following we note some statistics of our gold standards for clubs:<br/><b
 * Negative Corner Cases: 12
 
 <br/>
+
+**JokeCamp/Kaggle**
+* Mappings Total: 52
+* Positive: 26
+* Negative: 26
+* Corner Cases Total: 28
+* Positive Corner Cases: 20
+* Negative Corner Cases: 8
 
 ## Gold Standard for Players
 
