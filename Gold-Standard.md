@@ -94,12 +94,17 @@ In the following we note some statistics of our gold standards for clubs:<br/><b
         * **Umlauts/Apostrophes**, e.g.:
             * Thomas M*ue*ller = Thomas M*ü*ller
             * Mario G*ó*mez = Mario G*o*mez
+            * Joao Pedro Galvao = João Pedro
         * **Different club membership**, e.g.:
             * Hulk (club: *Porto*) = Hulk (club: *Zenit St. Petersburg*)
         * **Missing Names**, e.g.:
             * Ivanildo Cassamá = Ivanildo
+            * Abdoul Karim Yoda = Yoda
+            * Eric Choupo-Moting = Eric Maxim Choupo-Moting
         * **"Dirty" Names**, e.g.:
             * Raffael (footballer) = Raffael Caetano de Araújo
+        * **Missing bars**, e.g.:
+            *Klaas Jan Huntelaar = Klaas-Jan Huntelaar
     * **Negative**
         * **Same birth date**
         * **Similar / same names**, e.g.:
@@ -150,4 +155,14 @@ In the following we note some statistics of our gold standards for players:<br/>
 * Negative: 39
 * Corner Cases Total: 35
 * Positive Corner Cases: 10
+* Negative Corner Cases: 15
+
+<br/>
+
+**JokeCamp/Kaggle**
+* Mappings Total: 50
+* Positive: 25
+* Negative: 25
+* Corner Cases Total: 35
+* Positive Corner Cases: 20
 * Negative Corner Cases: 15
