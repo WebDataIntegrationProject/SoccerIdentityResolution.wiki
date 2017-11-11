@@ -37,5 +37,9 @@ Equally to the Linear Comparison, you have to decide on the features (= comparat
 
 Instead of combining these just linearly, with machine learning you can combine them with more sophisticated models. This means you have to decide which learning algorithm or ensemble learner you want to use (e.g. logistic regression and/or decision tree) and train it using some labeled training set (subset of the gold standard). Note that you could also export the training and test set as a CSV and import it into RapidMiner or Python to learn a model.
 
+From here on we should track all the matching rules related things we try with the corresponding resulting performance.
 
-From here on we should track all the matching rules related things we try with the corresponding resulting performance:
+## Results
+
+**Kaggle/DBpedia**
+
