@@ -70,12 +70,12 @@ In the following we note some statistics of our gold standards for clubs:<br/><b
 <br/>
 
 **Kaggle/DBpedia**
-* Mappings Total: 60
-* Positive: 38
-* Negative: 22
-* Corner Cases Total: 22
-* Positive Corner Cases: 10
-* Negative Corner Cases: 12
+* Mappings Total: 103
+* Positive: 55
+* Negative: 48
+* Corner Cases Total: 26
+* Positive Corner Cases: 12
+* Negative Corner Cases: 14
 
 <br/>
 
@@ -150,12 +150,12 @@ In the following we note some statistics of our gold standards for players:<br/>
 <br/>
 
 **DBpedia/Kaggle**
-* Mappings Total: 80
-* Positive: 41
-* Negative: 39
-* Corner Cases Total: 35
-* Positive Corner Cases: 10
-* Negative Corner Cases: 15
+* Mappings Total: 114
+* Positive: 59
+* Negative: 55
+* Corner Cases Total: 45
+* Positive Corner Cases: 29
+* Negative Corner Cases: 16
 
 <br/>
 
