@@ -71,7 +71,7 @@ Training Accuracy: 97.1429 % (68 out of 70) <br/>
 Precision 100% | Recall 100% | F1 100%
 
 
-### **Kaggle/DBpedia Players**
+### **Kaggle/DBpedia Clubs**
 
 **OPTION 1**
 
@@ -94,3 +94,71 @@ Blocker: None
 Threshold: 0.9 <br/>
 Training Accuracy: 92.5373 % (62 out of 67) <br/>
 Precision 100% | Recall 88.24% | F1 93.75%
+
+### **Kaggle/Jokecamp Players**
+
+**OPTION 1**
+
+Comparators
+- PlayerNameComparator
+- ClubNameComparator
+- PlayerHeightComparator
+
+Blocker: FirstLetterOfName
+Threshold: 0.9 <br/>
+Training Accuracy: ??% % (?? out of ??) <br/>
+Precision 100%| Recall 60% | F1 75%
+
+### **Kaggle/Jokecamp Players**
+
+**OPTION 1**
+
+Comparators
+- PlayerNameComparator
+- ClubNameComparator
+- PlayerHeightComparator
+
+Blocker: FirstLetterOfName
+Threshold: 0.9 <br/>
+Training Accuracy: ??% % (?? out of ??) <br/>
+Precision 100%| Recall 60% | F1 75%
+
+### **Kaggle/Jokecamp Players**
+
+**OPTION 1**
+
+Comparators
+- PlayerNameComparator
+- ClubNameComparator
+- PlayerHeightComparator
+
+Blocker: FirstLetterOfName
+Threshold: 0.9 <br/>
+Training Accuracy: ??% % (?? out of ??) <br/>
+Precision 100%| Recall 60% | F1 75%
+
+### **Kaggle/Jokecamp Clubs**
+
+**OPTION 1**
+
+Comparators
+- ClubNameComparator (with/without Normalization (doesn't change?!))
+- PlayerComparator
+
+Blocker: None
+Threshold: 0.9 <br/>
+Training Accuracy: ??% % (?? out of ??) <br/>
+Precision 100%| Recall 80% | F1 89%
+
+**OPTION 2**
+
+Comparators
+- ClubNameComparator (with Normalization/without Normalization (doesn't change?!))
+
+Blocker: None
+Threshold: 0.9 <br/>
+Training Accuracy: ??% % (?? out of ??) <br/>
+Precision 67%| Recall 80% | F1 73%
+
+
+
