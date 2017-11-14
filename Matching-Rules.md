@@ -109,20 +109,6 @@ Threshold: 0.9 <br/>
 Training Accuracy: ??% % (?? out of ??) <br/>
 Precision 100%| Recall 60% | F1 75%
 
-### **Kaggle/Jokecamp Players**
-
-**OPTION 1**
-
-Comparators
-- PlayerNameComparator
-- ClubNameComparator
-- PlayerHeightComparator
-
-Blocker: FirstLetterOfName
-Threshold: 0.9 <br/>
-Training Accuracy: ??% % (?? out of ??) <br/>
-Precision 100%| Recall 60% | F1 75%
-
 ### **Kaggle/Jokecamp Clubs**
 
 **OPTION 1**
