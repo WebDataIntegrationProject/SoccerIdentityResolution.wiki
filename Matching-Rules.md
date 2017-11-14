@@ -120,7 +120,7 @@ Comparators
 Blocker: NONE
 Threshold: 0.9 <br/>
 Training Accuracy: ??% % (?? out of ??) <br/>
-Precision 100%| Recall 60% | F1 75%
+Precision 80%| Recall 80% | F1 80%
 
 ### **Kaggle/Jokecamp Clubs**
 
