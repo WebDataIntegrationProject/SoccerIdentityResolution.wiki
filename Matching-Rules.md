@@ -43,7 +43,6 @@ From here on we should track all the matching rules related things we try with t
 
 ### **Kaggle/DBpedia Players**
 
-
 **OPTION 1**
 
 Comparators
@@ -52,9 +51,9 @@ Comparators
 - Levenshtein Club Comparison
 - Height Comparison
 
-Blocker: First 3 Characters (reduction ratio: 0.9948100584296516)
-Threshold: 0.9
-Training Accuracy: 97.1429 % (68 out of 70)
+Blocker: First 3 Characters (reduction ratio: 0.9948100584296516) <br/>
+Threshold: 0.9 <br/>
+Training Accuracy: 97.1429 % (68 out of 70) <br/>
 Precision 100% | Recall 94.12% | F1 96.97%
 
 
@@ -66,7 +65,21 @@ Comparators
 - Levenshtein Club Comparison
 - Height Comparison
 
-Blocker: First 1 Characters (reduction ratio: 0.9387295757132906)
-Threshold: 0.9
+Blocker: First 1 Characters (reduction ratio: 0.9387295757132906) <br/>
+Threshold: 0.9 <br/>
+Training Accuracy: 97.1429 % (68 out of 70) <br/>
 Precision 100% | Recall 100% | F1 100%
 
+
+### **Kaggle/DBpedia Players**
+
+**OPTION 1**
+
+Comparators
+- Club Name Comparator Lvenshtein with Normalization
+- Player Comparator
+
+Blocker: None
+Threshold: 0.9 <br/>
+Training Accuracy: 92.5373 % (62 out of 67) <br/>
+Precision 100% | Recall 100% | F1 100%
