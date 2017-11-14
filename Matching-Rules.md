@@ -77,9 +77,20 @@ Precision 100% | Recall 100% | F1 100%
 
 Comparators
 - Club Name Comparator Lvenshtein with Normalization
+
+Blocker: None
+Threshold: 0.9 <br/>
+Training Accuracy: 82% % (55 out of 67) <br/>
+Precision 100% | Recall 88.24% | F1 93.75%
+
+
+**OPTION 2**
+
+Comparators
+- Club Name Comparator Lvenshtein with Normalization
 - Player Comparator
 
 Blocker: None
 Threshold: 0.9 <br/>
 Training Accuracy: 92.5373 % (62 out of 67) <br/>
-Precision 100% | Recall 100% | F1 100%
+Precision 100% | Recall 88.24% | F1 93.75%
