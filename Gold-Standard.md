@@ -87,6 +87,16 @@ In the following we note some statistics of our gold standards for clubs:<br/><b
 * Positive Corner Cases: 20
 * Negative Corner Cases: 8
 
+### **Extended gold standard size (>100):
+
+**Kaggle/Transfermarkt**
+* Mappings Total: 103
+* Positive: 51
+* Negative: 52
+* Corner Cases Total: 55
+* Positive Corner Cases: 32
+* Negative Corner Cases: 23
+
 ## Gold Standard for Players
 
 * **Corner Cases**:
