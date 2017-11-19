@@ -193,3 +193,11 @@ In the following we note some statistics of our gold standards for players:<br/>
 * Corner Cases Total: 48 (or 56)
 * Positive Corner Cases: 15 (if we also count as corner case that the player is in a different club then it's 23)
 * Negative Corner Cases: 33
+
+**Dbpedia/Jokecamp**
+* Mappings Total: 100
+* Positive: 50
+* Negative: 50
+* Corner Cases Total: 53
+* Positive Corner Cases: 31
+* Negative Corner Cases: 22
