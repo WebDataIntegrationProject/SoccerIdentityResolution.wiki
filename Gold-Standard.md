@@ -97,6 +97,14 @@ In the following we note some statistics of our gold standards for clubs:<br/><b
 * Positive Corner Cases: 32
 * Negative Corner Cases: 23
 
+**DBpedia/Jokecamp**
+* Mappings Total: 100
+* Positive: 40
+* Negative: 60
+* Corner Cases Total: 35
+* Positive Corner Cases: 19
+* Negative Corner Cases: 16
+
 ## Gold Standard for Players
 
 * **Corner Cases**:
@@ -134,14 +142,6 @@ In the following we note some statistics of our gold standards for players:<br/>
 * Corner Cases Total: 12
 * Positive Corner Cases: 5
 * Negative Corner Cases: 7
-
-**DBpedia/Jokecamp**
-* Mappings Total: 50
-* Positive: 12
-* Negative: 38
-* Corner Cases Total: 10
-* Positive Corner Cases: 2
-* Negative Corner Cases: 8
 
 <!-- **TransferMarkt/Jokecamp**
 * Mappings Total: 27
